@@ -1,0 +1,25 @@
+{
+  "name": "nodejs",
+  "description": "teste de express",
+  "version": "1.0.0",
+  "main": "src/server",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "knex": "node -r ts-node/register ./node_modules/knex/bin/cli.js"
+  },
+  "author": "Rosendc30",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.3",
+    "express": "^5.2.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "knex": "^3.1.0",
+    "sqlite3": "^5.1.7",
+    "zod": "^4.3.5"
+  }
+}
